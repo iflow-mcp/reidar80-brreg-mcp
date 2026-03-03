@@ -1,10 +1,10 @@
 {
-  "name": "brreg-mcp-server",
+  "name": "@iflow-mcp/reidar80-brreg-mcp-server",
   "version": "1.0.0",
   "description": "MCP server for Norwegian Business Registry (Brønnøysundregistrene) API - access Norwegian company data, board members, subsidiaries, and organizational information",
   "main": "dist/brreg-mcp-server.js",
   "bin": {
-    "brreg-mcp": "dist/brreg-mcp-server.js"
+    "iflow-mcp-reidar80-brreg-mcp-server": "dist/brreg-mcp-server.js"
   },
   "type": "commonjs",
   "scripts": {
